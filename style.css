@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    margin: 40px auto;
+    max-width: 600px;
+}
+
+h2, h3 {
+    color: #333;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#noteInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #0077ff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+#notesList div {
+    background: #ffffff;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.note-text {
+    flex: 1;
+}
+
+.note-actions button {
+    margin-left: 10px;
+    padding: 6px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+}
+
+.note-actions button:first-child {
+    background: #ffb300;
+}
+
+.note-actions button:last-child {
+    background: #ff4d4d;
+}
+
+.note-actions button:first-child:hover {
+    background: #d49600;
+}
+
+.note-actions button:last-child:hover {
+    background: #d93636;
+}
